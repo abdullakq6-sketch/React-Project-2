@@ -3,7 +3,6 @@ import React, { createContext, useState, useContext } from 'react';
 const ThemeContext = createContext();
 
 export const ThemeProvider = ({ children }) => {
-  // Theme state: 'navy' (default) ya 'stealth' (dark)
   const [theme, setTheme] = useState('navy');
 
   const colors = {
@@ -17,7 +16,7 @@ export const ThemeProvider = ({ children }) => {
     stealth: {
       bg: '#121212',
       nav: '#1a1a1a',
-      accent: '#00ffcc', // Neon Green/Cyan for stealth feel
+      accent: '#00ffcc',
       text: '#fff',
       card: '#222'
     }

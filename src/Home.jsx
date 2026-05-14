@@ -1,23 +1,23 @@
 import React from 'react';
 import { navyData } from './data';
 import NavyCard from './NavyCard';
-import { useTheme } from './ThemeContext'; // Theme connect kiya
+import { useTheme } from './ThemeContext'; 
 
 const Home = () => {
-  const { theme } = useTheme(); // Global theme values uthayi
+  const { theme } = useTheme(); 
 
   const mainStyle = {
-    backgroundColor: theme.bg, // Dynamic background
+    backgroundColor: theme.bg, 
     minHeight: '100vh',
     padding: '50px 20px',
-    transition: 'background-color 0.4s ease' // Smooth transition effect
+    transition: 'background-color 0.4s ease'
   };
 
   return (
     <div style={mainStyle}>
       <header style={{ textAlign: 'center', marginBottom: '50px' }}>
         <h2 style={{ 
-          color: theme.nav, // Dynamic heading color
+          color: theme.nav, 
           fontSize: '40px', 
           textTransform: 'uppercase',
           transition: 'color 0.4s ease'
@@ -27,7 +27,7 @@ const Home = () => {
         <div style={{ 
           width: '80px', 
           height: '4px', 
-          backgroundColor: theme.accent, // Dynamic underline
+          backgroundColor: theme.accent, 
           margin: '10px auto',
           transition: 'background-color 0.4s ease'
         }}></div>

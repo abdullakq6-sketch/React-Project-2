@@ -1,15 +1,15 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { useTheme } from './ThemeContext'; // Context import kiya
+import { useTheme } from './ThemeContext'; 
 
 const Footer = () => {
-  const { theme, setTheme } = useTheme(); // Theme values nikali
+  const { theme, setTheme } = useTheme(); 
 
   const footerStyle = {
-    backgroundColor: theme.nav, // Dynamic Color
+    backgroundColor: theme.nav,
     color: '#fff',
     padding: '50px 20px 20px 20px',
-    borderTop: `5px solid ${theme.accent}`, // Dynamic Border
+    borderTop: `5px solid ${theme.accent}`, 
     marginTop: 'auto',
     transition: 'all 0.3s ease'
   };
@@ -30,7 +30,7 @@ const Footer = () => {
   };
 
   const headingStyle = {
-    color: theme.accent, // Dynamic Heading Color
+    color: theme.accent, 
     fontSize: '18px',
     marginBottom: '15px',
     textTransform: 'uppercase',
@@ -49,14 +49,12 @@ const Footer = () => {
   return (
     <footer style={footerStyle}>
       <div style={containerStyle}>
-        {/* Section 1: About */}
         <div style={sectionStyle}>
           <h3 style={headingStyle}>Navy Forces</h3>
           <p style={{ fontSize: '14px', lineHeight: '1.6', color: '#ccc' }}>
             Protecting international waters and ensuring global security through 
             innovation, leadership, and maritime excellence.
           </p>
-          {/* Restore Theme Button */}
           <button 
             onClick={() => setTheme('navy')} 
             style={{
@@ -74,7 +72,6 @@ const Footer = () => {
           </button>
         </div>
 
-        {/* Section 2: Quick Links - Updated with Link component */}
         <div style={sectionStyle}>
           <h3 style={headingStyle}>Navigation</h3>
           <Link to="/" style={linkStyle}>• Fleet Gallery</Link>
@@ -83,7 +80,6 @@ const Footer = () => {
           <Link to="/privacy" style={linkStyle}>• Privacy Policy</Link>
         </div>
 
-        {/* Section 3: Contact Info */}
         <div style={sectionStyle}>
           <h3 style={headingStyle}>Contact Us</h3>
           <p style={{ fontSize: '14px', color: '#ccc' }}>📍 Naval HQ, Sector 7, Maritime City</p>
@@ -92,7 +88,6 @@ const Footer = () => {
         </div>
       </div>
 
-      {/* Bottom Bar */}
       <div style={{ 
         textAlign: 'center', 
         borderTop: '1px solid rgba(255,255,255,0.1)', 

@@ -2,7 +2,6 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import App from './App';
 
-// Inline style for body to remove default margins
 const globalStyle = document.createElement('style');
 globalStyle.innerHTML = `
   body {
