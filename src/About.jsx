@@ -10,6 +10,7 @@ const About = () => {
         From massive aircraft carriers to stealthy submarines, our technology and brave personnel 
         work together to maintain peace across the globe.
       </p>
+     c
     </div>
   );
 };
